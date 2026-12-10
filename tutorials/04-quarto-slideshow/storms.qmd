@@ -1,0 +1,13 @@
+---
+title: "Storms"
+format: revealjs
+jupyter: python3
+---
+
+```{python}
+#| label: setup
+#| include: false
+import pandas as pd
+from plotnine import ggplot, aes, geom_bar
+storms = pd.read_csv("data/storms.csv")
+```

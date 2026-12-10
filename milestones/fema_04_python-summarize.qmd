@@ -9,7 +9,7 @@ This week, you learned about several more pandas methods.
 In this milestone you'll group the data by FEMA region and then summarize the results to calculate the grand total of financial IHP awards across qualifying disasters.
 
 To learn more about the variables contained in the data set,
-refer to the data dictionary [here](https://rstudio.github.io/academy-python-fema/assets/disasters_dictionary.html).
+refer to the data dictionary [here](https://rstudio.github.io/academy-python-fema/milestones/assets/disasters_dictionary.html).
 
 # Milestone
 

@@ -1,0 +1,33 @@
+---
+title: "Analysis of Palmer Penguins"
+author: Your favorite colleague
+format: html
+jupyter: python3
+execute:
+  echo: true
+---
+
+```{python}
+#| label: setup
+#| include: false
+from palmerpenguins import load_penguins_raw
+penguins = load_penguins()
+```
+
+## Exploring the data
+
+The `penguins` data set comes from the palmerpenguins package. We can examine it below.
+
+This dataset has `len(penguins)` rows.
+
+```{python}
+penguins
+```
+
+### Removing missing values
+
+The data set has some observations with missing values for body mass. We will filter those out below.
+
+```{python}
+penguins = penguins.dropna(subset=["body_mass_g"])
+```

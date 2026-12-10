@@ -9,7 +9,7 @@ This week, you learned about several more pandas methods and attributes. These f
 You'll use these skills to add a new column that contains the cumulative total financial Individuals and Households Program (IHP) awarded for a subset of the disaster declarations in the state of New York.
 
 To learn more about the variables contained in the data set, refer to the data dictionary
-[here](https://rstudio.github.io/academy-python-fema/assets/disasters_dictionary.html).
+[here](https://rstudio.github.io/academy-python-fema/milestones/assets/disasters_dictionary.html).
 
 # Milestone
 

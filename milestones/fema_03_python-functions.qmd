@@ -9,7 +9,7 @@ This week, you learned how to write and apply your own functions.
 You'll use these skills to add a column that contains the FEMA region where the disaster occurred (FEMA regions: https://www.fema.gov/about/organization/regions).
 
 To learn more about the variables contained in the data set, refer to the data dictionary
-[here](https://rstudio.github.io/academy-python-fema/assets/disasters_dictionary.html).
+[here](https://rstudio.github.io/academy-python-fema/milestones/assets/disasters_dictionary.html).
 
 # Milestone
 

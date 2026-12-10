@@ -1,0 +1,19 @@
+---
+title: "Texas housing sales report"
+format: html
+jupyter: python3
+---
+
+```{python}
+#| tags: [parameters]
+city = "Abilene"
+```
+
+```{python}
+#| label: setup
+#| include: false
+import pandas as pd
+from plotnine import ggplot, aes, geom_boxplot, geom_line
+from IPython.display import display, Markdown
+from plotnine.data import txhousing
+```

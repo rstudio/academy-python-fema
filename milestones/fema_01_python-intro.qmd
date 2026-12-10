@@ -7,7 +7,7 @@ format: html
 Welcome to your first project milestone!
 
 In this project, you will use Python to investigate real data on
-[FEMA Disaster Declarations](https://rstudio.github.io/academy-python-fema/assets/disasters_dictionary.html).
+[FEMA Disaster Declarations](https://rstudio.github.io/academy-python-fema/milestones/assets/disasters_dictionary.html).
 
 We'll split this project into milestones that build on each other to iteratively explore the data.
 
@@ -25,7 +25,7 @@ You'll share your extension with your groupmates at the weekly meeting, and show
 
 ## The `disasters` data set
 
-To learn more about the variables contained in the data set, refer to the data dictionary [here](https://rstudio.github.io/academy-python-fema/assets/disasters_dictionary.html).
+To learn more about the variables contained in the data set, refer to the data dictionary [here](https://rstudio.github.io/academy-python-fema/milestones/assets/disasters_dictionary.html).
 
 # Milestone
 

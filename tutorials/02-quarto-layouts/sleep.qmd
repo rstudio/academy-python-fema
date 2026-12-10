@@ -1,0 +1,23 @@
+---
+title: "Mammalian sleep"
+format: html
+jupyter: python3
+execute:
+  echo: false
+  warning: false
+---
+
+```{python}
+#| label: setup
+#| include: false
+import pandas as pd
+from plotnine import ggplot, aes, geom_point, geom_smooth, scale_y_log10, scale_x_log10, theme_minimal, labs
+from plotnine.data import msleep
+from IPython.display import display, Markdown
+```
+
+# Introduction to the Mammalian Sleep Dataset
+
+This report describes `msleep`, a data set of 83 mammals, including their body weight, brain size, total hours of sleep, and number of REM cycles.
+
+![Photo by NOAA on Unsplash](images/pilot_whale.jpg)
